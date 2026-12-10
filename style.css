@@ -872,7 +872,7 @@ body {
 }
 
 .footer {
-  padding: 4rem 0;
+  padding: 4rem 0 6.5rem 0;
   background-color: var(--bg-dark);
   color: var(--text-on-dark);
   text-align: center;
@@ -897,6 +897,45 @@ body {
   font-style: italic;
   font-size: 1rem;
   color: var(--brand-primary);
+}
+
+.footer-dev {
+  margin-top: 2.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(245, 238, 243, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  letter-spacing: 0.02em;
+}
+
+.dev-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--text-on-dark);
+  opacity: 0.85;
+  font-weight: 500;
+  text-decoration: none;
+  transition: opacity var(--transition-fast), color var(--transition-fast);
+}
+
+.dev-link svg {
+  color: var(--brand-primary);
+  transition: transform var(--transition-fast);
+}
+
+.dev-link:hover {
+  opacity: 1;
+  color: #FFFFFF;
+}
+
+.dev-link:hover svg {
+  transform: scale(1.15);
 }
 
 /* ==========================================================================
